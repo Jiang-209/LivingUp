@@ -1,0 +1,17 @@
+{
+  "name": "LivingUp",
+  "short_name": "LivingUp",
+  "description": "记录生活起居、饮食、运动、学习和任务清单。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7f8",
+  "theme_color": "#f5f7f8",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
